@@ -1,6 +1,6 @@
 module github.com/sclgo/impala-go
 
-go 1.26.10
+go 1.26.12
 
 require (
 	github.com/apache/thrift v0.24.0
